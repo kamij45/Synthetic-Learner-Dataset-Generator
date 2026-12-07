@@ -1,5 +1,5 @@
 ============================================================
-Rule-based (mine): synthetic_students.csv (100 rows)
+Rule-based : Rule Based synthetic Dataset.csv (100 rows)
 ============================================================
 1. Duplicates
   Duplicate IDs: 0
@@ -18,7 +18,7 @@ Rule-based (mine): synthetic_students.csv (100 rows)
   Emails/phone numbers found in text columns: 0
 
 ============================================================
-Seed-based (yours): my_synthetic_students_data.csv (500 rows)
+Seed-based : Synthetic generated dataset.csv (500 rows)
 ============================================================
 1. Duplicates
   Duplicate IDs: 0
@@ -39,9 +39,8 @@ Seed-based (yours): my_synthetic_students_data.csv (500 rows)
 ============================================================
 ISSUE LIST
 ============================================================
-Rule-based (mine): 1 issue(s)
+Rule-based : 1 issue(s)
   1. 37.0% of rows are in groups smaller than 3
      Suggested fix: Use wider bands (e.g. 10-year age groups) when sharing, or remove/merge rare combinations.
-Seed-based (yours): no issues above the thresholds.
+Seed-based: no issues above the thresholds.
 
-Note: these checks reduce risk but cannot prove privacy. They depend on the thresholds set at the top of this script.
